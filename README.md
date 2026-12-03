@@ -20,7 +20,7 @@
 
 I'm a **Computer Science and Business Systems** student at **KIT – Kalaignar Karunanidhi Institute of Technology, Coimbatore** (CGPA **8.45 / 10**), and a **fast learner** who loves building **full-stack applications** powered by **AI**.
 
-- 🤖 Building AI products with **Google Gemini**, **RAG** and **n8n** automation
+- 🤖 Building AI products with **LangChain**, **RAG** and **n8n** automation
 - 🌐 Full-stack with **React, Node.js, Express, MongoDB** and **Spring Boot**
 - 🧮 Sharpening **DSA** daily on LeetCode, CodeChef and Codeforces
 - 🏅 **36-hour hackathon finalist** and **Amazon ML Challenge** participant
