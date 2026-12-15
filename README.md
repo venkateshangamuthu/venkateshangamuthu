@@ -71,7 +71,6 @@ I'm a **Computer Science and Business Systems** student at **KIT – Kalaignar K
   <tr>
     <th align="left">AI & Automation</th>
     <td>
-      <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
       <img src="https://img.shields.io/badge/RAG-FF6F00?style=for-the-badge" />
       <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
       <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
