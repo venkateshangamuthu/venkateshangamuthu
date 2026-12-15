@@ -231,7 +231,7 @@ Browse product catalogs and manage shopping items through an interactive fronten
 
 | Platform | Solved | Max Rating | Highlight |
 |:--------:|:------:|:----------:|:---------:|
-| **LeetCode** | 580+ | 1665 | Top 17.65% globally |
+| **LeetCode** | 600+ | 1673 | Top 16.48% globally |
 | **CodeChef** | 520+ | 1422 | 2★ · Div 3 |
 | **Codeforces** | 15+ | 1095 | Pupil track |
 
